@@ -1,0 +1,11 @@
+i table ul {
+	margin: 0;
+	padding-left: 1.1em;
+}
+body { font-family: Arial, sans-serif; line-height: 1.35; padding: 1rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+caption { font-size: 1.3rem; font-weight: 600; margin-bottom: .5rem; }
+th, td { border: 1px solid #555; padding: 6px 8px; vertical-align: top; }
+th { background: #f0f0f0; }
+tbody tr:nth-child(even) { background: #fafafa; }
+i { font-style: italic; }
