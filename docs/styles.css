@@ -108,6 +108,8 @@ section.sound-group h3 { border-bottom: 1px solid #dde5d8; padding-bottom: 0.2em
 .sound-table th:last-child,
 .sound-table td:last-child { min-width: 295px; }
 .xc-link { font-size: 0.85em; }
+.sounds-subnav { margin: 0.5em 0 1.5em; font-size: 0.9em; }
+.sounds-pagination { margin-top: 2em; }
 
 /* === Source lists === */
 .sources { font-size: 0.9rem; padding-left: 1.25rem; }
