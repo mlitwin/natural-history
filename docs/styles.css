@@ -1,11 +1,128 @@
-i table ul {
-	margin: 0;
-	padding-left: 1.1em;
+/* Natural History — styles.css */
+
+/* === Reset === */
+*, *::before, *::after { box-sizing: border-box; }
+
+/* === Base === */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #222;
+  background: #fff;
 }
-body { font-family: Arial, sans-serif; line-height: 1.35; padding: 1rem; }
-table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
-caption { font-size: 1.3rem; font-weight: 600; margin-bottom: .5rem; }
-th, td { border: 1px solid #555; padding: 6px 8px; vertical-align: top; }
-th { background: #f0f0f0; }
-tbody tr:nth-child(even) { background: #fafafa; }
-i { font-style: italic; }
+img { max-width: 100%; height: auto; }
+a { color: #2d6a4f; }
+a:hover { color: #1a4a35; }
+
+/* === Site Header & Nav === */
+.site-header { background: #1b3a28; }
+.site-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0.7rem 1rem;
+}
+.nav-title { font-weight: 700; font-size: 1.05rem; color: #fff; text-decoration: none; margin-right: auto; }
+.site-nav ul { display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
+.site-nav a { color: #d4e8d0; text-decoration: none; }
+.site-nav a:hover { color: #fff; text-decoration: underline; }
+
+/* === Section Nav === */
+.section-nav {
+  font-size: 0.88rem;
+  padding: 0.55rem 0 0.65rem;
+  border-bottom: 1px solid #dde5d8;
+  margin-bottom: 0.85rem;
+  line-height: 2;
+}
+.section-nav a { color: #2d6a4f; text-decoration: none; }
+.section-nav a:hover { text-decoration: underline; }
+
+/* === Page Content === */
+.page-content {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 1.25rem 1rem 2.5rem;
+}
+
+/* === Typography === */
+h1 { font-size: 1.65rem; margin: 0.5rem 0 0.6rem; color: #1a3525; }
+h2 { font-size: 1.25rem; margin: 1.4rem 0 0.5rem; color: #1a3525;
+     border-bottom: 1px solid #dde5d8; padding-bottom: 0.2em; }
+h3 { font-size: 1.05rem; margin: 1.1rem 0 0.4rem; color: #2a4535; }
+p { margin: 0 0 0.8em; }
+
+/* === Tables === */
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; margin-bottom: 1.5rem; }
+th {
+  background: #e8eed8;
+  text-align: left;
+  padding: 0.4rem 0.65rem;
+  border: 1px solid #c8d4b0;
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+td { border: 1px solid #d4dcc8; padding: 0.45rem 0.65rem; vertical-align: top; }
+tbody tr:nth-child(even) { background: #f6faf2; }
+tbody tr:hover { background: #edf5e6; }
+
+/* === Description lists in cells === */
+dl { margin: 0; }
+dd { margin: 0 0 0.15em 0; }
+
+/* === Gallery images === */
+td img { max-width: 200px; height: auto; display: block; }
+
+/* === Audio iframes === */
+iframe { max-width: 100%; display: block; margin-top: 0.45em; border: 0; }
+
+/* === Sound Groups === */
+.group-desc { font-style: italic; color: #444; margin-bottom: 0.5em; }
+.listen-tip {
+  background: #f4f9ef;
+  border-left: 3px solid #5a9a6a;
+  padding: 0.5rem 0.9rem;
+  margin: 0.5rem 0 1.25rem;
+  font-size: 0.9rem;
+}
+.difficulty {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 3px;
+  margin-bottom: 0.5em;
+}
+.d-beginner    { background: #d4edda; color: #155724; }
+.d-intermediate { background: #fff3cd; color: #856404; }
+.d-advanced    { background: #f8d7da; color: #721c24; }
+section.sound-group { margin-bottom: 2.5em; }
+section.sound-group h3 { border-bottom: 1px solid #dde5d8; padding-bottom: 0.2em; }
+.sound-table th:last-child,
+.sound-table td:last-child { min-width: 295px; }
+.xc-link { font-size: 0.85em; }
+
+/* === Source lists === */
+.sources { font-size: 0.9rem; padding-left: 1.25rem; }
+.sources li { margin-bottom: 0.3em; }
+
+/* === Home page === */
+.home-intro { font-size: 1.05rem; color: #444; margin: 0.5rem 0 1.5rem; }
+
+/* === Mobile === */
+@media (max-width: 680px) {
+  h1 { font-size: 1.3rem; }
+  h2 { font-size: 1.1rem; }
+  .page-content { padding: 1rem 0.75rem 2rem; }
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  td img { max-width: 120px; }
+  .sound-table th:last-child,
+  .sound-table td:last-child { min-width: 240px; }
+}

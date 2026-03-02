@@ -1,19 +1,10 @@
 # Natural History
 
-Putting together some guides and info
+Field guides to the plants and birds of Point Reyes National Seashore and the broader Bay Area.
 
-## Point Reyes
+**Site:** https://antoninus.org/natural-history/
 
-Sources:
-* https://www.nps.gov/pore/learn/nature/treesandshrubs.htm
+## Contents
 
-https://onetam.maps.arcgis.com/home/webmap/viewer.html?useExisting=1&layers=8775fdc88e09427e9116058ea9b3ce1c
-
-
-https://onetam.maps.arcgis.com/apps/mapviewer/index.html?layers=8775fdc88e09427e9116058ea9b3ce1c
-
-
-https://calscape.org/Hesperocyparis-macrocarpa-(Monterey-Cypress)-2
-https://dendro.cnre.vt.edu/dendrology/syllabus/factsheet.cfm?ID=783
-
-https://pubs.usgs.gov/of/2005/1127/chapter9.pdf
+- **Trees & Shrubs** — oaks, pines & conifers, cypress, willows, and common shrubs
+- **Birds** — species by habitat (forest, scrub, grassland, wetland, coast) plus a sound groups guide for learning calls by ear

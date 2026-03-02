@@ -1,20 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Natural History</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Natural History — Point Reyes</title>
+    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Field guides to trees, shrubs, and birds of Point Reyes National Seashore and the Bay Area." />
 </head>
 <body>
-    <header>
-        <h1>Natural History</h1>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Site navigation">
+            <a class="nav-title" href="index.html">Natural History</a>
+            <ul>
+                <li><a href="trees/index.html">Trees &amp; Shrubs</a></li>
+                <li><a href="birds/index.html">Birds</a></li>
+            </ul>
+        </nav>
     </header>
-    
-    <nav>
-        <h2>Table of Contents</h2>
-        <ul>
-            <li><a href="./trees.html">Point Reyes: Trees and Shrubs</a></li>
-        </ul>
-    </nav>
+    <main class="page-content">
+        <h1>Natural History</h1>
+        <p class="home-intro">Field guides to the plants and birds of Point Reyes National Seashore and the broader Bay Area.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Guide</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><a href="trees/index.html">Trees &amp; Shrubs</a></td>
+                    <td>Identification guide to oaks, conifers, cypress, willows, and common shrubs of Point Reyes.</td>
+                </tr>
+                <tr>
+                    <td><a href="birds/index.html">Birds</a></td>
+                    <td>Common birds of Point Reyes organized by habitat, plus a sound groups guide for learning calls and songs.</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
 </body>
 </html>
