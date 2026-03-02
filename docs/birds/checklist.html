@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bird Checklist — Point Reyes</title>
+    <link rel="stylesheet" href="../styles.css">
+    <meta name="description" content="Taxonomic checklist of ~113 common birds at Point Reyes National Seashore — track sightings and navigate to each species entry." />
+    <style>
+        .checklist { list-style: none; padding: 0; margin: 0; }
+        .checklist li { margin: 0.2em 0; }
+        .checklist label { display: flex; align-items: baseline; gap: 0.5em; cursor: pointer; }
+        .checklist input[type="checkbox"] { flex-shrink: 0; margin-top: 0.1em; }
+        .checklist i { color: #555; font-size: 0.9em; }
+        .checklist h3 { margin: 1.2em 0 0.4em; font-size: 1em; text-transform: uppercase;
+                        letter-spacing: 0.05em; color: #555; border-bottom: 1px solid #ddd;
+                        padding-bottom: 0.2em; }
+        .checklist-controls { margin: 1em 0; }
+        .checklist-controls button { margin-right: 0.5em; }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Site navigation">
+            <a class="nav-title" href="../index.html">Natural History</a>
+            <ul>
+                <li><a href="../trees/index.html">Trees &amp; Shrubs</a></li>
+                <li><a href="../birds/index.html">Birds</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="page-content">
+        <nav class="section-nav" aria-label="Birds section">
+            <a href="index.html">Overview</a> ·
+            <a href="sounds.html">Sound Groups</a> ·
+            <a href="forest.html">Forest</a> ·
+            <a href="scrub.html">Scrub</a> ·
+            <a href="open.html">Grassland</a> ·
+            <a href="water.html">Wetland</a> ·
+            <a href="coastal.html">Coast</a> ·
+            <a href="checklist.html">Checklist</a>
+        </nav>
+
+        <h1>Bird Checklist</h1>
+        <p>113 species in taxonomic order. Check off species as you see them; click any name to jump to its full entry on the habitat page.</p>
+
+        <div class="checklist-controls">
+            <button onclick="document.querySelectorAll('.checklist input').forEach(c=>c.checked=false)">Clear all</button>
+            <button onclick="document.querySelectorAll('.checklist input').forEach(c=>c.checked=true)">Check all</button>
+        </div>
+
+        <ul class="checklist">
+
+            <h3>Ducks &amp; Geese</h3>
+            <li><label><input type="checkbox"><a href="water.html#canada-goose">Canada Goose</a> <i>Branta canadensis</i></label></li>
+            <li><label><input type="checkbox"><a href="water.html#mallard">Mallard</a> <i>Anas platyrhynchos</i></label></li>
+            <li><label><input type="checkbox"><a href="water.html#northern-shoveler">Northern Shoveler</a> <i>Spatula clypeata</i></label></li>
+            <li><label><input type="checkbox"><a href="water.html#canvasback">Canvasback</a> <i>Aythya valisineria</i></label></li>
+            <li><label><input type="checkbox"><a href="water.html#greater-scaup">Greater Scaup</a> <i>Aythya marila</i></label></li>
+            <li><label><input type="checkbox"><a href="water.html#lesser-scaup">Lesser Scaup</a> <i>Aythya affinis</i></label></li>
+            <li><label><input type="checkbox"><a href="water.html#bufflehead">Bufflehead</a> <i>Bucephala albeola</i></label></li>
+
+            <h3>Quail &amp; Turkey</h3>
+            <li><label><input type="checkbox"><a href="open.html#wild-turkey">Wild Turkey</a> <i>Meleagris gallopavo</i></label></li>
+            <li><label><input type="checkbox"><a href="scrub.html#california-quail">California Quail</a> <i>Callipepla californica</i></label></li>
+
+            <h3>Loons &amp; Grebes</h3>
+            <li><label><input type="checkbox"><a href="coastal.html#common-loon">Common Loon</a> <i>Gavia immer</i></label></li>
+            <li><label><input type="checkbox"><a href="water.html#pied-billed-grebe">Pied-billed Grebe</a> <i>Podilymbus podiceps</i></label></li>
+            <li><label><input type="checkbox"><a href="coastal.html#western-grebe">Western Grebe</a> <i>Aechmophorus occidentalis</i></label></li>
+
+            <h3>Pigeons &amp; Doves</h3>
+            <li><label><input type="checkbox"><a href="forest.html#band-tailed-pigeon">Band-tailed Pigeon</a> <i>Patagioenas fasciata</i></label></li>
+            <li><label><input type="checkbox"><a href="open.html#mourning-dove">Mourning Dove</a> <i>Zenaida macroura</i></label></li>
+
+            <h3>Swifts &amp; Hummingbirds</h3>
+            <li><label><input type="checkbox"><a href="open.html#white-throated-swift">White-throated Swift</a> <i>Aeronautes saxatalis</i></label></li>
+            <li><label><input type="checkbox"><a href="scrub.html#allens-hummingbird">Allen's Hummingbird</a> <i>Selasphorus sasin</i></label></li>
+            <li><label><input type="checkbox"><a href="scrub.html#annas-hummingbird">Anna's Hummingbird</a> <i>Calypte anna</i></label></li>
+
+            <h3>Shorebirds</h3>
+            <li><label><input type="checkbox"><a href="coastal.html#black-oystercatcher">Black Oystercatcher</a> <i>Haematopus bachmani</i></label></li>
+            <li><label><input type="checkbox"><a href="coastal.html#black-necked-stilt">Black-necked Stilt</a> <i>Himantopus mexicanus</i></label></li>
+            <li><label><input type="checkbox"><a href="coastal.html#killdeer">Killdeer</a> <i>Charadrius vociferus</i></label></li>
+            <li><label><input type="checkbox"><a href="coastal.html#whimbrel">Whimbrel</a> <i>Numenius phaeopus</i></label></li>
+            <li><label><input type="checkbox"><a href="coastal.html#long-billed-curlew">Long-billed Curlew</a> <i>Numenius americanus</i></label></li>
+            <li><label><input type="checkbox"><a href="coastal.html#marbled-godwit">Marbled Godwit</a> <i>Limosa fedoa</i></label></li>
+            <li><label><input type="checkbox"><a href="coastal.html#willet">Willet</a> <i>Tringa semipalmata</i></label></li>
+
+            <h3>Gulls &amp; Terns</h3>
+            <li><label><input type="checkbox"><a href="coastal.html#heermanns-gull">Heermann's Gull</a> <i>Larus heermanni</i></label></li>
+            <li><label><input type="checkbox"><a href="coastal.html#ring-billed-gull">Ring-billed Gull</a> <i>Larus delawarensis</i></label></li>
+            <li><label><input type="checkbox"><a href="coastal.html#california-gull">California Gull</a> <i>Larus californicus</i></label></li>
+            <li><label><input type="checkbox"><a href="coastal.html#western-gull">Western Gull</a> <i>Larus occidentalis</i></label></li>
+            <li><label><input type="checkbox"><a href="coastal.html#forsters-tern">Forster's Tern</a> <i>Sterna forsteri</i></label></li>
+            <li><label><input type="checkbox"><a href="coastal.html#elegant-tern">Elegant Tern</a> <i>Thalasseus elegans</i></label></li>
+
+            <h3>Pelicans, Cormorants &amp; Herons</h3>
+            <li><label><input type="checkbox"><a href="coastal.html#brown-pelican">Brown Pelican</a> <i>Pelecanus occidentalis</i></label></li>
+            <li><label><input type="checkbox"><a href="coastal.html#brandts-cormorant">Brandt's Cormorant</a> <i>Urile penicillatus</i></label></li>
+            <li><label><input type="checkbox"><a href="coastal.html#double-crested-cormorant">Double-crested Cormorant</a> <i>Nannopterum auritum</i></label></li>
+            <li><label><input type="checkbox"><a href="water.html#great-blue-heron">Great Blue Heron</a> <i>Ardea herodias</i></label></li>
+            <li><label><input type="checkbox"><a href="water.html#great-egret">Great Egret</a> <i>Ardea alba</i></label></li>
+            <li><label><input type="checkbox"><a href="water.html#snowy-egret">Snowy Egret</a> <i>Egretta thula</i></label></li>
+            <li><label><input type="checkbox"><a href="water.html#black-crowned-night-heron">Black-crowned Night Heron</a> <i>Nycticorax nycticorax</i></label></li>
+
+            <h3>Vultures, Hawks &amp; Eagles</h3>
+            <li><label><input type="checkbox"><a href="open.html#turkey-vulture">Turkey Vulture</a> <i>Cathartes aura</i></label></li>
+            <li><label><input type="checkbox"><a href="water.html#osprey">Osprey</a> <i>Pandion haliaetus</i></label></li>
+            <li><label><input type="checkbox"><a href="coastal.html#bald-eagle">Bald Eagle</a> <i>Haliaeetus leucocephalus</i></label></li>
+            <li><label><input type="checkbox"><a href="open.html#sharp-shinned-hawk">Sharp-shinned Hawk</a> <i>Accipiter striatus</i></label></li>
+            <li><label><input type="checkbox"><a href="open.html#coopers-hawk">Cooper's Hawk</a> <i>Accipiter cooperii</i></label></li>
+            <li><label><input type="checkbox"><a href="forest.html#red-shouldered-hawk">Red-shouldered Hawk</a> <i>Buteo lineatus</i></label></li>
+            <li><label><input type="checkbox"><a href="open.html#red-tailed-hawk">Red-tailed Hawk</a> <i>Buteo jamaicensis</i></label></li>
+
+            <h3>Owls</h3>
+            <li><label><input type="checkbox"><a href="open.html#american-barn-owl">American Barn Owl</a> <i>Tyto alba</i></label></li>
+
+            <h3>Kingfishers</h3>
+            <li><label><input type="checkbox"><a href="water.html#belted-kingfisher">Belted Kingfisher</a> <i>Megaceryle alcyon</i></label></li>
+
+            <h3>Woodpeckers</h3>
+            <li><label><input type="checkbox"><a href="forest.html#acorn-woodpecker">Acorn Woodpecker</a> <i>Melanerpes formicivorus</i></label></li>
+            <li><label><input type="checkbox"><a href="forest.html#downy-woodpecker">Downy Woodpecker</a> <i>Dryobates pubescens</i></label></li>
+            <li><label><input type="checkbox"><a href="forest.html#nuttalls-woodpecker">Nuttall's Woodpecker</a> <i>Dryobates nuttallii</i></label></li>
+            <li><label><input type="checkbox"><a href="forest.html#hairy-woodpecker">Hairy Woodpecker</a> <i>Dryobates villosus</i></label></li>
+            <li><label><input type="checkbox"><a href="forest.html#pileated-woodpecker">Pileated Woodpecker</a> <i>Dryocopus pileatus</i></label></li>
+            <li><label><input type="checkbox"><a href="forest.html#northern-flicker">Northern Flicker</a> <i>Colaptes auratus</i></label></li>
+
+            <h3>Falcons</h3>
+            <li><label><input type="checkbox"><a href="open.html#american-kestrel">American Kestrel</a> <i>Falco sparverius</i></label></li>
+            <li><label><input type="checkbox"><a href="coastal.html#merlin">Merlin</a> <i>Falco columbarius</i></label></li>
+            <li><label><input type="checkbox"><a href="coastal.html#peregrine-falcon">Peregrine Falcon</a> <i>Falco peregrinus</i></label></li>
+
+            <h3>Flycatchers</h3>
+            <li><label><input type="checkbox"><a href="forest.html#pacific-slope-flycatcher">Pacific-slope Flycatcher</a> <i>Empidonax difficilis</i></label></li>
+            <li><label><input type="checkbox"><a href="water.html#willow-flycatcher">Willow Flycatcher</a> <i>Empidonax traillii</i></label></li>
+            <li><label><input type="checkbox"><a href="water.html#black-phoebe">Black Phoebe</a> <i>Sayornis nigricans</i></label></li>
+            <li><label><input type="checkbox"><a href="open.html#says-phoebe">Say's Phoebe</a> <i>Sayornis saya</i></label></li>
+
+            <h3>Vireos</h3>
+            <li><label><input type="checkbox"><a href="forest.html#huttons-vireo">Hutton's Vireo</a> <i>Vireo huttoni</i></label></li>
+            <li><label><input type="checkbox"><a href="forest.html#warbling-vireo">Warbling Vireo</a> <i>Vireo gilvus</i></label></li>
+
+            <h3>Jays &amp; Crows</h3>
+            <li><label><input type="checkbox"><a href="forest.html#stellers-jay">Steller's Jay</a> <i>Cyanocitta stelleri</i></label></li>
+            <li><label><input type="checkbox"><a href="scrub.html#california-scrub-jay">California Scrub-Jay</a> <i>Aphelocoma californica</i></label></li>
+            <li><label><input type="checkbox"><a href="scrub.html#american-crow">American Crow</a> <i>Corvus brachyrhynchos</i></label></li>
+            <li><label><input type="checkbox"><a href="scrub.html#common-raven">Common Raven</a> <i>Corvus corax</i></label></li>
+
+            <h3>Swallows</h3>
+            <li><label><input type="checkbox"><a href="open.html#violet-green-swallow">Violet-green Swallow</a> <i>Tachycineta thalassina</i></label></li>
+            <li><label><input type="checkbox"><a href="open.html#barn-swallow">Barn Swallow</a> <i>Hirundo rustica</i></label></li>
+
+            <h3>Chickadees, Titmice &amp; Bushtit</h3>
+            <li><label><input type="checkbox"><a href="forest.html#oak-titmouse">Oak Titmouse</a> <i>Baeolophus inornatus</i></label></li>
+            <li><label><input type="checkbox"><a href="forest.html#chestnut-backed-chickadee">Chestnut-backed Chickadee</a> <i>Poecile rufescens</i></label></li>
+            <li><label><input type="checkbox"><a href="scrub.html#bushtit">Bushtit</a> <i>Psaltriparus minimus</i></label></li>
+
+            <h3>Nuthatches &amp; Creepers</h3>
+            <li><label><input type="checkbox"><a href="forest.html#pygmy-nuthatch">Pygmy Nuthatch</a> <i>Sitta pygmaea</i></label></li>
+            <li><label><input type="checkbox"><a href="forest.html#red-breasted-nuthatch">Red-breasted Nuthatch</a> <i>Sitta canadensis</i></label></li>
+            <li><label><input type="checkbox"><a href="forest.html#white-breasted-nuthatch">White-breasted Nuthatch</a> <i>Sitta carolinensis</i></label></li>
+            <li><label><input type="checkbox"><a href="forest.html#brown-creeper">Brown Creeper</a> <i>Certhia americana</i></label></li>
+
+            <h3>Wrens</h3>
+            <li><label><input type="checkbox"><a href="forest.html#pacific-wren">Pacific Wren</a> <i>Troglodytes pacificus</i></label></li>
+            <li><label><input type="checkbox"><a href="forest.html#house-wren">House Wren</a> <i>Troglodytes aedon</i></label></li>
+            <li><label><input type="checkbox"><a href="scrub.html#bewicks-wren">Bewick's Wren</a> <i>Thryomanes bewickii</i></label></li>
+            <li><label><input type="checkbox"><a href="water.html#marsh-wren">Marsh Wren</a> <i>Cistothorus palustris</i></label></li>
+
+            <h3>Kinglets</h3>
+            <li><label><input type="checkbox"><a href="forest.html#golden-crowned-kinglet">Golden-crowned Kinglet</a> <i>Regulus satrapa</i></label></li>
+            <li><label><input type="checkbox"><a href="forest.html#ruby-crowned-kinglet">Ruby-crowned Kinglet</a> <i>Corthylio calendula</i></label></li>
+
+            <h3>Wrentit</h3>
+            <li><label><input type="checkbox"><a href="scrub.html#wrentit">Wrentit</a> <i>Chamaea fasciata</i></label></li>
+
+            <h3>Thrushes</h3>
+            <li><label><input type="checkbox"><a href="open.html#western-bluebird">Western Bluebird</a> <i>Sialia mexicana</i></label></li>
+            <li><label><input type="checkbox"><a href="forest.html#hermit-thrush">Hermit Thrush</a> <i>Catharus guttatus</i></label></li>
+            <li><label><input type="checkbox"><a href="forest.html#swainsons-thrush">Swainson's Thrush</a> <i>Catharus ustulatus</i></label></li>
+            <li><label><input type="checkbox"><a href="forest.html#varied-thrush">Varied Thrush</a> <i>Ixoreus naevius</i></label></li>
+            <li><label><input type="checkbox"><a href="open.html#american-robin">American Robin</a> <i>Turdus migratorius</i></label></li>
+
+            <h3>Mockingbirds, Starlings &amp; Waxwings</h3>
+            <li><label><input type="checkbox"><a href="scrub.html#northern-mockingbird">Northern Mockingbird</a> <i>Mimus polyglottos</i></label></li>
+            <li><label><input type="checkbox"><a href="open.html#european-starling">European Starling</a> <i>Sturnus vulgaris</i></label></li>
+            <li><label><input type="checkbox"><a href="open.html#cedar-waxwing">Cedar Waxwing</a> <i>Bombycilla cedrorum</i></label></li>
+
+            <h3>Sparrows</h3>
+            <li><label><input type="checkbox"><a href="open.html#house-sparrow">House Sparrow</a> <i>Passer domesticus</i></label></li>
+            <li><label><input type="checkbox"><a href="scrub.html#california-towhee">California Towhee</a> <i>Melozone crissalis</i></label></li>
+            <li><label><input type="checkbox"><a href="scrub.html#spotted-towhee">Spotted Towhee</a> <i>Pipilo maculatus</i></label></li>
+            <li><label><input type="checkbox"><a href="open.html#song-sparrow">Song Sparrow</a> <i>Melospiza melodia</i></label></li>
+            <li><label><input type="checkbox"><a href="open.html#savannah-sparrow">Savannah Sparrow</a> <i>Passerculus sandwichensis</i></label></li>
+            <li><label><input type="checkbox"><a href="open.html#dark-eyed-junco">Dark-eyed Junco</a> <i>Junco hyemalis</i></label></li>
+            <li><label><input type="checkbox"><a href="open.html#white-crowned-sparrow">White-crowned Sparrow</a> <i>Zonotrichia leucophrys</i></label></li>
+            <li><label><input type="checkbox"><a href="open.html#golden-crowned-sparrow">Golden-crowned Sparrow</a> <i>Zonotrichia atricapilla</i></label></li>
+
+            <h3>Finches</h3>
+            <li><label><input type="checkbox"><a href="scrub.html#purple-finch">Purple Finch</a> <i>Haemorhous purpureus</i></label></li>
+            <li><label><input type="checkbox"><a href="open.html#house-finch">House Finch</a> <i>Haemorhous mexicanus</i></label></li>
+            <li><label><input type="checkbox"><a href="open.html#pine-siskin">Pine Siskin</a> <i>Spinus pinus</i></label></li>
+            <li><label><input type="checkbox"><a href="open.html#lesser-goldfinch">Lesser Goldfinch</a> <i>Spinus psaltria</i></label></li>
+            <li><label><input type="checkbox"><a href="open.html#american-goldfinch">American Goldfinch</a> <i>Spinus tristis</i></label></li>
+
+            <h3>Blackbirds</h3>
+            <li><label><input type="checkbox"><a href="open.html#western-meadowlark">Western Meadowlark</a> <i>Sturnella neglecta</i></label></li>
+            <li><label><input type="checkbox"><a href="open.html#red-winged-blackbird">Red-winged Blackbird</a> <i>Agelaius phoeniceus</i></label></li>
+            <li><label><input type="checkbox"><a href="open.html#brewers-blackbird">Brewer's Blackbird</a> <i>Euphagus cyanocephalus</i></label></li>
+
+            <h3>Warblers</h3>
+            <li><label><input type="checkbox"><a href="scrub.html#orange-crowned-warbler">Orange-crowned Warbler</a> <i>Leiothlypis celata</i></label></li>
+            <li><label><input type="checkbox"><a href="scrub.html#wilsons-warbler">Wilson's Warbler</a> <i>Cardellina pusilla</i></label></li>
+            <li><label><input type="checkbox"><a href="water.html#yellow-warbler">Yellow Warbler</a> <i>Setophaga petechia</i></label></li>
+            <li><label><input type="checkbox"><a href="water.html#common-yellowthroat">Common Yellowthroat</a> <i>Geothlypis trichas</i></label></li>
+            <li><label><input type="checkbox"><a href="forest.html#yellow-rumped-warbler">Yellow-rumped Warbler</a> <i>Setophaga coronata</i></label></li>
+            <li><label><input type="checkbox"><a href="forest.html#townsends-warbler">Townsend's Warbler</a> <i>Setophaga townsendi</i></label></li>
+
+            <h3>Grosbeaks &amp; Tanagers</h3>
+            <li><label><input type="checkbox"><a href="forest.html#black-headed-grosbeak">Black-headed Grosbeak</a> <i>Pheucticus melanocephalus</i></label></li>
+            <li><label><input type="checkbox"><a href="forest.html#western-tanager">Western Tanager</a> <i>Piranga ludoviciana</i></label></li>
+
+        </ul>
+    </main>
+</body>
+</html>
